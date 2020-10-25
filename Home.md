@@ -1,1 +1,2 @@
-Welcome to the cp wiki!
+# Resources for CP
+
