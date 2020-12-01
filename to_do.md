@@ -13,4 +13,5 @@
 
 ### next job:
 * binary search
+*https://www.hackerearth.com/practice/notes/power-of-binary-search/
 * segment tree
