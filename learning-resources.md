@@ -1,3 +1,6 @@
+### Data structure Blog:
+*https://codeforces.com/blog/entry/15729 
+
 ### DFS tree Blog:
 * https://codeforces.com/blog/entry/68138
 
